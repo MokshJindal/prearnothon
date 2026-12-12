@@ -75,17 +75,17 @@ function createBackgroundShader() {
       float crispSpecular = pow(max(0.0, 1.0 - abs(waveField - 0.15)), 8.0);
       float crest = wideSheen * 0.5 + crispSpecular * 0.9;
 
-      // TOP (scroll 0.0): BLACK-GOLD
-      vec3 c0_shadow = vec3(0.0008, 0.0007, 0.0002);
-      vec3 c0_wave1  = vec3(0.090,  0.072,  0.006);
-      vec3 c0_wave2  = vec3(0.050,  0.038,  0.003);
-      vec3 c0_crest  = vec3(0.62,   0.48,   0.07);
+      // TOP (scroll 0.0): BLACK-SUNSET CORAL
+      vec3 c0_shadow = vec3(0.0009, 0.0004, 0.0003);
+      vec3 c0_wave1  = vec3(0.095,  0.036,  0.014);
+      vec3 c0_wave2  = vec3(0.055,  0.018,  0.009);
+      vec3 c0_crest  = vec3(0.78,   0.32,   0.12);
 
-      // BOTTOM (scroll 1.0): BLACK-AMBER
-      vec3 c1_shadow = vec3(0.0010, 0.0006, 0.0002);
-      vec3 c1_wave1  = vec3(0.100,  0.050,  0.006);
-      vec3 c1_wave2  = vec3(0.055,  0.026,  0.003);
-      vec3 c1_crest  = vec3(0.70,   0.36,   0.06);
+      // BOTTOM (scroll 1.0): BLACK-DEEP DUSK
+      vec3 c1_shadow = vec3(0.0010, 0.0003, 0.0003);
+      vec3 c1_wave1  = vec3(0.088,  0.026,  0.012);
+      vec3 c1_wave2  = vec3(0.048,  0.014,  0.008);
+      vec3 c1_crest  = vec3(0.72,   0.24,   0.09);
 
       float t = smoothstep(0.0, 1.0, scroll);
       vec3 colShadow = mix(c0_shadow, c1_shadow, t);

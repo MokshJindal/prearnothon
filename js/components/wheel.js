@@ -3,7 +3,7 @@
 
 /* ---------- the orange sun-wheel ---------- */
 function wheelSVG(uid, o = {}) {
-  const c1 = o.c1 || '#FF9A3C', c2 = o.c2 || '#FF6A13';
+  const c1 = o.c1 || '#FF9E75', c2 = o.c2 || '#FF6A2B';
   let spokes = '', rays = '';
   for (let i = 0; i < 24; i++) {
     const a = i * 15;

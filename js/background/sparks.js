@@ -28,12 +28,12 @@ function createSparks() {
 
     if (Math.random() < 0.65) {
       colors[i * 3]     = 1.0;
-      colors[i * 3 + 1] = 0.78 + Math.random() * 0.12;
-      colors[i * 3 + 2] = 0.05 + Math.random() * 0.10;
+      colors[i * 3 + 1] = 0.38 + Math.random() * 0.16;
+      colors[i * 3 + 2] = 0.12 + Math.random() * 0.12;
     } else {
       colors[i * 3]     = 1.0;
-      colors[i * 3 + 1] = 0.92 + Math.random() * 0.08;
-      colors[i * 3 + 2] = 0.60 + Math.random() * 0.20;
+      colors[i * 3 + 1] = 0.68 + Math.random() * 0.14;
+      colors[i * 3 + 2] = 0.45 + Math.random() * 0.18;
     }
 
     sparkData.push({

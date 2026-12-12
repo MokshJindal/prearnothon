@@ -34,11 +34,11 @@ function initScene() {
   keyLight.shadow.bias = -0.001;
   scene.add(keyLight);
 
-  const rimLight = new THREE.DirectionalLight('#fff3c4', 10.0);
+  const rimLight = new THREE.DirectionalLight('#ffd8c2', 10.0);
   rimLight.position.set(-5, 3, -4);
   scene.add(rimLight);
 
-  const fillLight = new THREE.DirectionalLight('#fff3e6', 0.8);
+  const fillLight = new THREE.DirectionalLight('#ffe8dc', 0.8);
   fillLight.position.set(-2, -4, 2);
   scene.add(fillLight);
 }
