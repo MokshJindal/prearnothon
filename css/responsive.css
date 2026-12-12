@@ -1,0 +1,51 @@
+/* ============ RESPONSIVE ============ */
+@media (max-width:1100px){
+  .tiers{grid-template-columns:repeat(5,minmax(200px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+  .tier{scroll-snap-align:center}
+  .pillars{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:819px){
+  .navlinks{display:none}
+  .burger{display:block}
+  .brand small{display:none}
+  .hide-m{display:none!important}
+  :root{--R:clamp(290px,80vw,380px)}
+  .scroll-indicator{right:10px;height:80px}
+  .scene{padding-top:84px;padding-bottom:20px}
+  .grid3{grid-template-columns:1fr;gap:10px}
+  .grid3 .card{padding:14px}
+  .grid3 .card p{font-size:.8rem}
+  .nums{grid-template-columns:repeat(3,1fr);gap:12px 8px}
+  .num b{font-size:1.5rem}
+  .tl{grid-template-columns:1fr;padding:0 0 0 40px;margin-top:16px}
+  .tl-line{top:8px;bottom:8px;left:13px;right:auto;width:2px;height:auto}
+  .tl-fill{transform-origin:top;transform:scaleY(0)}
+  .tl-node{text-align:left;padding:7px 0}
+  .tl-node p{display:none}
+  .tl-dot{left:-34px;top:12px;margin-left:0}
+  .days{grid-template-columns:1fr;gap:10px}
+  .days p{font-size:.78rem}
+  .pillars{grid-template-columns:repeat(2,1fr);gap:8px}
+  .pillars .card{padding:12px}
+  .tiers{grid-template-columns:none;display:flex}
+  .tier{flex:0 0 78%}
+  .logos{grid-template-columns:repeat(3,1fr)}
+  .faq{grid-template-columns:1fr;gap:0}
+  .faq .col{gap:8px;margin-bottom:8px}
+  .ocard{grid-template-columns:1fr;gap:14px;border-radius:22px}
+  .xl-list{flex-direction:row;flex-wrap:wrap;gap:8px}
+  .xl{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.9rem}
+  .xl:hover{padding-left:14px}
+  .ocard .btn{margin:10px 0}
+  .ocard .info{margin:8px 0 2px}
+  .hint{bottom:14px}
+}
+@media (max-height:760px){
+  .sub.cut{display:none}
+  .tier li:nth-child(3){display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .w{transition-duration:.2s;filter:none}
+  .btn-primary::after,.shine,.halo,.halo::after,.card::before{animation:none}
+  .hint i{animation:none}
+}

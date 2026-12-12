@@ -1,0 +1,15 @@
+/* ============ VARIABLES ============ */
+:root{
+  --black:#000000; --ink:#050505; --card:#0c0c09; --card-hi:#14130d;
+  --line:rgba(255,214,10,.14); --line-hi:rgba(255,214,10,.45);
+  --yellow:#FFD60A; --yellow-hi:#FFE866; --yellow-soft:#FFF3A8;
+  --gold:#E6B800; --gold-deep:#B8860B;
+  --orange:#FF6A13; --orange-hi:#FF9A3C;
+  --text:#F6F2E1; --muted:#A8A28A;
+  --glow:0 0 40px rgba(255,214,10,.35);
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --R:clamp(320px,38vw,560px);
+  --cw:min(340px,72vw);
+  --ch:clamp(290px,46vh,420px);
+}
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}

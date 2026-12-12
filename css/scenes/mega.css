@@ -1,0 +1,9 @@
+/* MEGA */
+.scene.mega{padding:0}
+.mglow{position:absolute;left:0;right:0;bottom:0;height:75%;background:radial-gradient(ellipse at 50% 100%,rgba(255,214,10,.38),transparent 65%);z-index:-1;pointer-events:none}
+.marq{position:relative;overflow:hidden;width:100%;margin-bottom:clamp(14px,3vh,30px);border-block:1px solid var(--line);padding:11px 0}
+.marq-in{display:inline-flex;white-space:nowrap;will-change:transform}
+.marq-g{display:inline-flex;flex:none;font:500 12px var(--mono);letter-spacing:.2em;color:var(--yellow)}
+.marq-g span{padding-right:2.2em}
+.wm.mega{font-size:15.5vw;line-height:1}
+.mega-cap{margin-top:clamp(12px,2.4vh,26px);font:500 11px var(--mono);letter-spacing:.4em;color:var(--muted)}

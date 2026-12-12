@@ -1,0 +1,22 @@
+/* OUTRO */
+.ocard{position:relative;max-width:1100px;width:100%;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,3.2vw,44px);padding:clamp(20px,3.2vw,44px);border-radius:28px;text-align:left;box-shadow:var(--glow);background:rgba(10,10,6,.82)}
+.ocard .wm{font-size:clamp(1.6rem,3.2vw,2.7rem)}
+.ocard .info{color:var(--muted);line-height:1.55;font-size:clamp(.88rem,1.05vw,1rem);margin:14px 0 6px}
+.ocard .info.two{color:var(--text)}
+.ocard .btn{margin:18px 0 16px}
+.loc{display:inline-flex;align-items:center;gap:10px;color:var(--text);font-size:.95rem;padding:10px 14px;border:1px solid var(--line);border-radius:14px;transition:border-color .3s,background .3s}
+.loc:hover{border-color:var(--line-hi);background:rgba(255,214,10,.06)}
+.loc svg{width:18px;height:18px;color:var(--yellow);flex:none}
+.ocard h4{font:500 11px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--yellow);margin:0 0 8px}
+.xl-list{display:flex;flex-direction:column;margin-bottom:clamp(10px,2vh,20px)}
+.xl{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:1.05rem;font-weight:500;color:var(--text);transition:color .25s,padding .25s}
+.xl:hover{color:var(--yellow);padding-left:6px}
+.xl span{color:var(--yellow)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.row .lab{display:block;font:500 10px var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.row a,.row .val{color:var(--text);font-size:.95rem;word-break:break-all}
+.row a:hover{color:var(--yellow)}
+.copy{flex:none;font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;border:1px solid var(--line-hi);color:var(--yellow);transition:background .25s,color .25s}
+.copy:hover{background:rgba(255,214,10,.14)}
+.copy.done{background:var(--yellow);color:#000}
+.copyright{margin-top:14px;font:400 11px var(--mono);color:var(--muted);letter-spacing:.06em}

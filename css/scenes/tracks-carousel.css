@@ -1,0 +1,21 @@
+/* TRACKS / CAROUSEL */
+.stage3d{position:relative;width:min(1180px,100%);flex:1 1 auto;min-height:300px;max-height:520px;perspective:1500px;margin-top:6px;display:flex;align-items:center;justify-content:center;touch-action:pan-y;cursor:grab}
+.stage3d:active{cursor:grabbing}
+.ring{position:relative;width:var(--cw);height:var(--ch);transform-style:preserve-3d;will-change:transform}
+.c3{position:absolute;inset:0;transform:rotateY(calc(var(--i)*360deg/7)) translateZ(var(--R))}
+.cin{height:100%;display:flex;flex-direction:column;gap:8px;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .3s,filter .3s,border-color .3s,box-shadow .3s}
+.cin.is-active{box-shadow:0 0 50px rgba(255,214,10,.28)}
+.cin .ctop{display:flex;justify-content:space-between;align-items:center}
+.cin .ctag{font-size:10px;line-height:1.5;color:var(--yellow);margin-top:6px}
+.cin h3{font-size:clamp(1.25rem,2vw,1.7rem);margin:2px 0 4px}
+.cin p{font-size:clamp(.85rem,1.05vw,.98rem)}
+.floor{position:absolute;left:50%;top:50%;width:calc(var(--R)*2);height:calc(var(--R)*2);margin:calc(var(--R)*-1) 0 0 calc(var(--R)*-1);border:1px solid rgba(255,214,10,.22);border-radius:50%;transform:translateY(calc(var(--ch)*.62)) translateZ(calc(var(--R)*-1)) rotateX(75deg);pointer-events:none;box-shadow:0 0 40px rgba(255,214,10,.08),inset 0 0 40px rgba(255,214,10,.06)}
+.ctrl{display:flex;align-items:center;gap:16px;margin-top:6px}
+.ctrl .count{font:500 13px var(--mono);letter-spacing:.14em;color:var(--text);min-width:78px;text-align:center}
+.arrow{width:42px;height:42px;border-radius:50%;border:1px solid var(--line-hi);color:var(--yellow);font-size:22px;line-height:1;display:grid;place-items:center;background:rgba(255,214,10,.05);transition:background .25s,transform .25s}
+.arrow:hover{background:rgba(255,214,10,.16);transform:scale(1.08)}
+.stage3d.flat{perspective:none;display:block;overflow-x:auto;scroll-snap-type:x mandatory;cursor:auto;padding:10px 0}
+.stage3d.flat .ring{display:flex;gap:14px;transform:none!important;width:max-content;height:auto}
+.stage3d.flat .c3{position:relative;transform:none;scroll-snap-align:center;width:var(--cw);height:var(--ch)}
+.stage3d.flat .floor{display:none}
+.stage3d.flat .cin{opacity:1!important;filter:none!important;transform:none!important}

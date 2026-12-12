@@ -1,0 +1,14 @@
+/* TIMELINE */
+.tl{position:relative;width:min(1100px,100%);margin-top:clamp(20px,4.5vh,44px);display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding-top:34px}
+.tl-line{position:absolute;top:13px;left:12.5%;right:12.5%;height:2px;background:rgba(255,214,10,.15);border-radius:2px}
+.tl-fill{position:absolute;inset:0;background:linear-gradient(90deg,var(--gold-deep),var(--yellow),var(--yellow-soft));box-shadow:0 0 14px var(--yellow);transform-origin:left;transform:scaleX(0);border-radius:2px}
+.tl-node{position:relative;padding:0 12px;text-align:center}
+.tl-dot{position:absolute;top:-27px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;border:2px solid rgba(255,214,10,.4);background:#000;transition:all .4s}
+.tl-node.hit .tl-dot{background:var(--yellow);border-color:var(--yellow-hi);box-shadow:0 0 20px var(--yellow);transform:scale(1.4)}
+.tl-node h3{font-size:clamp(1rem,1.4vw,1.3rem);font-weight:650;letter-spacing:-.02em;color:var(--text);margin:6px 0 4px;opacity:.65;transition:opacity .4s}
+.tl-node p{color:var(--muted);font-size:clamp(.78rem,.95vw,.9rem);line-height:1.45}
+.tl-node.hit h3{opacity:1}
+.tl-node .mono{opacity:.7;transition:opacity .4s}.tl-node.hit .mono{opacity:1}
+.days{display:grid;grid-template-columns:1fr 1fr;gap:16px;width:min(1100px,100%);margin-top:clamp(14px,3vh,30px)}
+.days .card{padding:clamp(14px,2vh,22px)}
+.days h3{margin:6px 0 4px}

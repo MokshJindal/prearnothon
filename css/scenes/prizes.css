@@ -1,0 +1,14 @@
+/* PRIZES */
+.bignum{position:relative;font-weight:800;letter-spacing:-.05em;line-height:.95;font-size:clamp(3.6rem,18vw,16rem);display:flex;align-items:baseline;justify-content:center;gap:.1em;font-variant-numeric:tabular-nums;margin-top:clamp(0px,1vh,10px)}
+.bignum .lakh{font-size:.46em;font-weight:300;letter-spacing:-.03em;opacity:0;transform:translateY(.2em);transition:opacity 1s 1.3s,transform 1s 1.3s}
+.scene.live .bignum .lakh{opacity:1;transform:none}
+.halo{position:absolute;left:50%;top:42%;width:min(70vw,760px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,214,10,.2),transparent 62%);animation:halo 5s ease-in-out infinite;z-index:-1;pointer-events:none}
+.halo::after{content:'';position:absolute;inset:12%;border-radius:50%;border:1px dashed rgba(255,214,10,.28);animation:spin 40s linear infinite}
+@keyframes halo{0%,100%{opacity:.7;scale:1}50%{opacity:1;scale:1.08}}
+.pillars{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;width:min(1200px,100%);margin-top:clamp(10px,2vh,22px)}
+.pillars .card{padding:16px}
+.pillars h3{font-size:clamp(.95rem,1.25vw,1.15rem);margin:4px 0 8px}
+.pillars .mono{font-size:9.5px;line-height:1.5}
+.chiprow{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:clamp(8px,1.8vh,16px)}
+.vchip{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:1px solid var(--line-hi);border-radius:999px;font:500 11px var(--mono);letter-spacing:.1em;color:var(--text);background:rgba(255,214,10,.05)}
+.vchip b{color:var(--yellow)}

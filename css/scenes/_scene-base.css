@@ -1,0 +1,14 @@
+/* ============ SCENES ============ */
+.scene{position:absolute;inset:0;z-index:16;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(84px,12vh,118px) clamp(16px,4vw,56px) clamp(24px,5vh,52px);opacity:0;visibility:hidden;pointer-events:none;will-change:transform,opacity;text-align:center}
+.scene>*{max-width:100%}
+.stack{display:flex;flex-direction:column;align-items:center;gap:clamp(8px,1.6vh,16px);width:100%}
+
+/* readability over the bright wave crests: soft dark scrim behind content, background shine stays visible around it */
+.scene{--scrim:.74}
+.scene::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 80% 72% at 50% 55%,rgba(0,0,0,var(--scrim)) 0%,rgba(0,0,0,calc(var(--scrim)*.82)) 55%,rgba(0,0,0,0) 100%)}
+.scene[data-scene="hero"]{--scrim:.5}
+.scene[data-scene="outro"]{--scrim:.55}
+.scene.mega::before{display:none}
+.scene p,.scene .mono,.scene .cap,.scene h3,.scene .pill,.scene .vchip,.scene .count,.scene .tag,.scene .h2,.scene .note,.scene .foot,.scene .mega-cap,.scene .q{text-shadow:0 1px 10px rgba(0,0,0,.9),0 0 2px rgba(0,0,0,.6)}
+.scene .shine,.scene .shine *,.scene .wm .ch,.scene .chip,.scene .btn{text-shadow:none}
+.marq{background:rgba(0,0,0,.55)}
