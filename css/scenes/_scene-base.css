@@ -9,6 +9,6 @@
 .scene[data-scene="hero"]{--scrim:.5}
 .scene[data-scene="outro"]{--scrim:.55}
 .scene.mega::before{display:none}
-.scene p,.scene .mono,.scene .cap,.scene h3,.scene .pill,.scene .vchip,.scene .count,.scene .tag,.scene .h2,.scene .note,.scene .foot,.scene .mega-cap,.scene .q{text-shadow:0 1px 10px rgba(0,0,0,.9),0 0 2px rgba(0,0,0,.6)}
+.scene p,.scene .mono,.scene .cap,.scene h3,.scene .pill,.scene .vchip,.scene .count,.scene .tag,.scene .h2,.scene .note,.scene .foot,.scene .mega-cap,.scene .q{text-shadow:0 1px 6px rgba(0,0,0,.85)}
 .scene .shine,.scene .shine *,.scene .wm .ch,.scene .chip,.scene .btn{text-shadow:none}
 .marq{background:rgba(0,0,0,.55)}

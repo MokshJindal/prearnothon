@@ -23,6 +23,7 @@ function updateForegroundElement(scroll, velocity, mx, my, elapsedTime) {
   updateTiers();
   tickCounters(performance.now());
   if (hintEl) hintEl.style.opacity = (1 - clamp(scroll / 0.02)).toFixed(2);
+
   if (finePointer && !reduced) {
     cgx += (cgtx - cgx) * 0.12; cgy += (cgty - cgy) * 0.12;
     cglowEl.style.transform = `translate3d(${cgx.toFixed(1)}px,${cgy.toFixed(1)}px,0)`;

@@ -28,7 +28,7 @@ function splitWords(el) {
 
 function buildScenes() {
   $$('[data-wheel]').forEach((el, i) => {
-    el.innerHTML = wheelSVG('w' + i, el.dataset.wheel === 'yellow' ? { c1: '#FF9E75', c2: '#FF7A45' } : {});
+    el.innerHTML = wheelSVG('w' + i, el.dataset.wheel === 'yellow' ? { c1: '#F69573', c2: '#E87652' } : {});
   });
 
   $$('.wm').forEach(wm => {

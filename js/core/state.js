@@ -22,6 +22,7 @@ const shaderUniforms = THREE ? {
 } : null;
 
 let sparkParticles;
-const sparkCount = 450;
+const isLowPerf = window.innerWidth < 820 || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
+const sparkCount = isLowPerf ? 120 : 260;
 const sparkData = [];
 const sizes = { width: window.innerWidth, height: window.innerHeight };

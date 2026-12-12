@@ -1,13 +1,15 @@
 /* ============ VARIABLES ============ */
 :root{
-  --black:#000000; --ink:#050404; --card:#0d0907; --card-hi:#17100c;
-  --line:rgba(255,122,69,.16); --line-hi:rgba(255,138,85,.48);
-  --yellow:#FF7A45; --yellow-hi:#FF9E75; --yellow-soft:#FFC4A8;
-  --gold:#E85D25; --gold-deep:#B83B12;
-  --orange:#FF6A13; --orange-hi:#FF9A3C;
-  --text:#FAF3EE; --muted:#B09D93;
-  --glow:0 0 40px rgba(255,122,69,.36);
-  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --black:#000000; --ink:#050403; --card:#0a0805; --card-hi:#141009;
+  --line:rgba(255,158,27,.18); --line-hi:rgba(255,194,71,.5);
+  --yellow:#FF9E1B; --yellow-hi:#FFC247; --yellow-soft:#FFE38C;
+  --gold:#F07C00; --gold-deep:#B85300;
+  --orange:#FF8C1A; --orange-hi:#FFB84D;
+  --text:#FAF7F0; --muted:#ACA18E;
+  --glow:0 0 42px rgba(255,158,27,.38);
+  --display:'Cinzel',Georgia,serif;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --mono:'Cinzel',Georgia,serif;
   --R:clamp(320px,38vw,560px);
   --cw:min(340px,72vw);
   --ch:clamp(290px,46vh,420px);

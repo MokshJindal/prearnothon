@@ -24,7 +24,6 @@ function updateScenes(scroll) {
       s.lastT = sig;
       el.style.opacity = a;
       el.style.transform = `translate3d(0,${dy}px,0)`;
-      el.style.filter = (a < 0.995 && !reduced) ? `blur(${((1 - a) * 8).toFixed(1)}px)` : 'none';
     }
     const live = a > 0.55;
     if (live !== s.live) {
