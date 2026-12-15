@@ -9,3 +9,4 @@
 .wm.static .ch{animation:wmsheen 6s linear infinite;animation-delay:calc(var(--i)*-200ms)}
 .wm.mega .pre .ch{background-image:linear-gradient(110deg,#fff 0%,var(--yellow-soft) 30%,var(--yellow) 50%,var(--yellow-soft) 70%,#fff 100%)}
 .wm.mega .thon .ch{opacity:.92}
+#o-mover{filter:brightness(1.22) drop-shadow(0 0 18px rgba(255,152,96,.8)) drop-shadow(0 0 42px rgba(255,125,70,.45))}
