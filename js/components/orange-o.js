@@ -61,7 +61,7 @@ function updateO(scroll, velocity, t) {
   moverEl.style.opacity = o.toFixed(3);
 
   let rot = reduced ? t * 3 : t * 9 + scroll * 1440 + velocity * 600 - (1 - clamp((t - 0.7) / 1.4)) * 720;
-  const svg = wheelEl.firstElementChild;
-  if (svg) svg.style.transform = `rotate(${rot.toFixed(2)}deg)`;
+  const body = $('.wheel-body', wheelEl);
+  if (body) body.setAttribute('transform', `rotate(${rot.toFixed(2)} 100 100)`);
   if (shineEl) shineEl.setAttribute('transform', `rotate(${(-rot * 1.5).toFixed(1)} 100 100)`);
 }
